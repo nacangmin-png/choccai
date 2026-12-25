@@ -14,10 +14,10 @@
       </array>
       <key>metadata</key>
       <dict>
-        <key>bundle-identifier</key><string>com.example.app</string>
-        <key>bundle-version</key><string>1.0</string>
+        <key>bundle-identifier</key><string>app.scorpio6485.ocean5947</string>
+        <key>bundle-version</key><string>1</string>
         <key>kind</key><string>software</string>
-        <key>title</key><string>Ten App</string>
+        <key>title</key><string>67CafeRacer</string>
       </dict>
     </dict>
   </array>
